@@ -3,6 +3,8 @@
 A simple **Spring Boot URL Shortener API** that allows users to shorten long URLs, retrieve the original URL, delete them, and track usage statistics.  
 Built with **Spring Boot, Spring Data JPA, and Hibernate**.
 
+Project url - https://roadmap.sh/projects/url-shortening-service
+
 ---
 
 ## 📌 Features
